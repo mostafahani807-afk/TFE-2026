@@ -1,0 +1,3 @@
+\chapter*{List of Abbreviations}
+
+Add the list of abbreviations or glossary if applicable.
